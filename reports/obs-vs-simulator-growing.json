@@ -1,0 +1,112 @@
+{
+  "sources": {
+    "reference": null,
+    "simulation": null
+  },
+  "unknown_segment_size": {
+    "reference": true,
+    "simulation": true,
+    "status": "pass"
+  },
+  "scale_ns": {
+    "reference": 1000000,
+    "simulation": 1000000,
+    "status": "pass"
+  },
+  "seek_head_present": {
+    "reference": false,
+    "simulation": false,
+    "status": "pass"
+  },
+  "info_present": {
+    "reference": true,
+    "simulation": true,
+    "status": "pass"
+  },
+  "tracks_present": {
+    "reference": true,
+    "simulation": true,
+    "status": "pass"
+  },
+  "cues_present": {
+    "reference": false,
+    "simulation": false,
+    "status": "pass"
+  },
+  "duration_present": {
+    "reference": false,
+    "simulation": false,
+    "status": "pass"
+  },
+  "track_format": {
+    "reference": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 320,
+        "height": 180,
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ],
+    "simulation": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 320,
+        "height": 180,
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ],
+    "status": "pass"
+  },
+  "bytes": {
+    "reference": 1437696,
+    "simulation": 1499136,
+    "status": "observed",
+    "reason": "depends on duration, content and encoder"
+  },
+  "clusters": {
+    "reference": 5,
+    "simulation": 5,
+    "status": "observed",
+    "reason": "depends on duration, content and encoder"
+  },
+  "min_cluster_bytes": {
+    "reference": 283631,
+    "simulation": 295343,
+    "status": "observed",
+    "reason": "depends on duration, content and encoder"
+  },
+  "max_cluster_bytes": {
+    "reference": 293425,
+    "simulation": 317036,
+    "status": "observed",
+    "reason": "depends on duration, content and encoder"
+  },
+  "min_cluster_interval_ticks": {
+    "reference": 1984,
+    "simulation": 1984,
+    "status": "observed",
+    "reason": "depends on duration, content and encoder"
+  },
+  "max_cluster_interval_ticks": {
+    "reference": 2006,
+    "simulation": 2006,
+    "status": "observed",
+    "reason": "depends on duration, content and encoder"
+  }
+}

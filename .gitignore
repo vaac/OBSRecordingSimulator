@@ -1,0 +1,4 @@
+__pycache__/
+runs/
+.gui-settings.json
+/chronos-growing-mkv.patch
